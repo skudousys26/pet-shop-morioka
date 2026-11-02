@@ -5,7 +5,6 @@ body{
 .card-grid{
     width: 100%;
     display: grid;
-    flex-wrap: wrap;
     grid-template-columns: repeat(2, 1fr);
 }
 .text-center{
