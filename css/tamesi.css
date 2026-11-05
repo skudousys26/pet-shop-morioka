@@ -1,18 +1,58 @@
 /* cssを試すため */
-body{
-    background-color: azure;
+
+
+.cover {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* center から flex-start に変更（左寄せ） */
+    justify-content: center;  /* 追加（上下中央揃え） */
+height: 500px;
 }
-.card-grid{
-    width: 100%;
+.h2{
+    color: white;
+    margin-left: 100px;
+}
+.card-grid {
+    width: 600px;
+    height: 250px;
+
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-left: 100px;
 }
-.text-center{
-    display: inline-block;
+
+.card {
+    background-color: white;
     display: flex;
     justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+    font-weight: bold;
+    /* box-shadow: 4px 4px 0px #1a1a1a; */
+    
 }
-#dog-sec{
+.card:hover{
+    transform: translate(2px, 2px);
+  box-shadow: 4px 4px 0px #1a1a1a;
+}
+
+#cat-sec .cover {
+    align-items: flex-end;
+}
+
+#cat-sec .h2,
+#cat-sec .card-grid {
+    margin-left: 0;
+    margin-right: 100px;
+}
+
+.center {
+    text-align: center;
+    justify-content: center;
+}
+
+.backGroundImage {
     height: 500px;
-    background-image: url(kotetsuPAR581282041_TP_V.jpg);
+    background-image: url(../images/dog1.jpg);
 }
