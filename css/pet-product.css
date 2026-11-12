@@ -1,0 +1,128 @@
+body{
+    margin: 0;
+}
+.header{
+    background-color: #4c4c4c;
+    display: flex;
+}
+.font-white{
+    color: white;
+}
+
+.cover {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* center から flex-start に変更（左寄せ） */
+    justify-content: center;  /* 追加（上下中央揃え） */
+height: 500px;
+}
+.h2{
+    color: white;
+    margin-left: 100px;
+}
+.card-grid {
+    width: 600px;
+    height: 250px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-left: 100px;
+}
+.2card{
+    
+}
+
+.font-weight-and-size{
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.guide-sec-div{
+    display: flex;
+    gap: 30px;
+    justify-content: center; /* 横方向の中央揃え */
+  align-items: center;
+  padding-bottom: 40px;
+}
+.news-sec{
+padding-bottom: 40px;
+}
+
+.Guide-card{
+    height: 150px;
+    width: 600;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #eeeeee;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #eeeeee;
+    /* box-shadow: 4px 4px 0px #1a1a1a; */
+    
+}
+.card:hover{
+    transform: translate(2px, 2px);
+  box-shadow: 4px 4px 0px #1a1a1a;
+}
+.Guide-card:hover{
+    transform: translate(2px, 2px);
+  box-shadow: 4px 4px 0px #1a1a1a;
+}
+
+#cat-sec .cover {
+    align-items: flex-end;
+}
+
+#cat-sec .h2,
+#cat-sec .card-grid {
+    margin-left: 0;
+    margin-right: 100px;
+}
+
+.center {
+    text-align: center;
+    justify-content: center;
+}
+
+.backGroundImage {
+    height: 500px;
+    background-image: url(../images/dog1.jpg);
+}
+.guide-sec{
+    background-color: #f8f6e6;
+    padding: 20px;
+    margin: 0;
+}
+.news-sec{
+    display: flex;
+  flex-direction: column; /* 縦並びにする */
+  align-items: center;    /* 横方向（中央）に寄せる */
+    background-color: #e2e3e5;
+}
+.news{
+    width: 75%;
+    padding: 40px;
+}
+.bg-secondary-subtle{
+    background-color: white;
+}
+.headline{
+    height: 50px;
+}
+.topImage{
+    width: 75%;
+}
+.topImageDiv{
+    display: flex;
+  justify-content: center; /* 水平方向の中央揃え */
+  align-items: center;     /* 垂直方向の中央揃え */
+}
