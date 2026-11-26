@@ -90,6 +90,7 @@ padding-bottom: 40px;
 }
 
 .center {
+    display: flex;
     text-align: center;
     justify-content: center;
     align-items: center;
@@ -112,7 +113,12 @@ padding-bottom: 40px;
 }
 .news{
     width: 75%;
-    padding: 40px;
+    /* padding: 40px; */
+    padding: 0 20px 0 20px;
+    /* gap: 10px; */
+}
+.news-margin{
+    margin-right: 10px;
 }
 .bg-secondary-subtle{
     background-color: white;
@@ -143,8 +149,8 @@ padding-bottom: 40px;
 }
 
 .circle{
-    width: 40px;
-    height: 40px;
+    width: 35px;
+    height: 35px;
     background-color: white;
     position: absolute;
     border-radius: 5000px;
@@ -157,4 +163,10 @@ padding-bottom: 40px;
     flex-direction: column;
     height: 320px;
     width: 200px;
+}
+
+.bg-black{
+    background-color: #565656;
+    color: white;
+    padding: 0 5px 0 5px;
 }
