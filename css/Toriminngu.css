@@ -59,9 +59,15 @@ gap: 100px;
 .Rule {
     padding: 10px;
 }
+.warming {
+    font-weight: 700;
+}
 .staff {
     padding: 10px;
     justify-content: center;
+}
+.kind {
+    font-weight: 700;
 }
 
 
