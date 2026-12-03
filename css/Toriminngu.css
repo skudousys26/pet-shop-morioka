@@ -5,8 +5,11 @@ html {
 .kodawari{
     background-image: url("git_practice/pet-shop-morioka/images/topHero.jpg");
     text-align: center;
-margin-right: 20px;
-margin-left: 20px;
+margin-right: 10px;
+margin-left: 10px;
+border-top: 2px solid #8b5a2b;
+border-bottom: 2px solid #8b5a2b;
+
 }
 h2 {
       padding: 10px;
@@ -55,6 +58,16 @@ gap: 100px;
 }
 .Rule {
     padding: 10px;
+}
+.warming {
+    font-weight: 700;
+}
+.staff {
+    padding: 10px;
+    justify-content: center;
+}
+.kind {
+    font-weight: 700;
 }
 
 
